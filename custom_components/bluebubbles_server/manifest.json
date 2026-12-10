@@ -1,0 +1,13 @@
+{
+  "domain": "bluebubbles_server",
+  "name": "BlueBubbles Server",
+  "codeowners": [
+    "@davidcoulson"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/davidcoulson/ha-bluebubbles-server",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/davidcoulson/ha-bluebubbles-server/issues",
+  "version": "0.1.0"
+}
