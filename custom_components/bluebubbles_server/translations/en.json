@@ -73,5 +73,11 @@
     "cannot_connect": {
       "message": "Couldn't reach the BlueBubbles server: {error}"
     }
+  },
+  "services": {
+    "reload_code": {
+      "name": "Reload code",
+      "description": "Load BlueBubbles Server's Python files from disk again, without restarting Home Assistant."
+    }
   }
 }
